@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Keep b534c7f1-a71e-4d66…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "XigzXEGB0ku6l1SlyNdvLg",
+  "Reference": "40XOwWObhESxES46swmxgA/XigzXEGB0ku6l1SlyNdvLg",
+  "ParentRef": "40XOwWObhESxES46swmxgA/63752NI9VEmvBZ-DnFXbTQ",
+  "Created": "2025-11-08T08:31:46.1851428Z",
+  "Updated": "2025-11-08T08:31:46.1851428Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

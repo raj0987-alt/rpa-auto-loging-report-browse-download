@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Friends Knittings Limit…",
+  "Type": "Element",
+  "Id": "h65hgeNrJU-ydvjS_nYcuQ",
+  "Reference": "40XOwWObhESxES46swmxgA/h65hgeNrJU-ydvjS_nYcuQ",
+  "ParentRef": "40XOwWObhESxES46swmxgA/63752NI9VEmvBZ-DnFXbTQ",
+  "Created": "2025-11-08T05:31:15.8386752Z",
+  "Updated": "2025-11-08T05:31:15.8386752Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

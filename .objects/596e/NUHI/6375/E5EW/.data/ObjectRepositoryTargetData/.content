@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="NiZXVlcHpEasVuumnDwxVQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228" DesignTimeRectangle="9, 296, 92, 724" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='sidebar' parentid='root' tag='DIV' /&gt;" Guid="0cc5a468-17e1-41df-9514-fe86a509027a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="11d0f8c394591402098ee21fa43baa95.png" xmlns="">0fNTVzKAYX0G5-hYgi61TBg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Hover</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

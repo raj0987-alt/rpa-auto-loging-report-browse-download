@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mpfnBIwPFUmlAesRtbIDuA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228/hourly-production" CVScreenId="4ed31768-5b8f-4db3-be3e-20137a79e672" CvTextArea="589, 421, 156, 13" CvTextArgument="Friends Knittings Limited" CvType="Text" DesignTimeRectangle="570, 411, 440, 36" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='option' tag='LI' /&gt;" Guid="7ed516a6-66f9-454b-aea7-a1150c38f191" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="914bbb669841db3f59516c61d658d763.png" xmlns="">0BQdZor2Sc0yZohVheSyynA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

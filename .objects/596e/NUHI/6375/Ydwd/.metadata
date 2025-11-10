@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Keep baae4011-5769-4f88…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "YdwdnF4GOk2AcS-JNSAYbg",
+  "Reference": "40XOwWObhESxES46swmxgA/YdwdnF4GOk2AcS-JNSAYbg",
+  "ParentRef": "40XOwWObhESxES46swmxgA/63752NI9VEmvBZ-DnFXbTQ",
+  "Created": "2025-11-08T11:09:01.7334556Z",
+  "Updated": "2025-11-08T11:09:01.7334556Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

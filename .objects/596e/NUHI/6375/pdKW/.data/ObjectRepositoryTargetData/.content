@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="qks8xHnCkEqos7F5sQB1Wg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228" CVScreenId="571ed704-4b0e-4a6c-bd70-10f57edcfd84" CvTextArea="67, 704, 66, 23" CvTextArgument="Sewing" CvType="Text" DesignTimeRectangle="39, 698, 239, 37" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;aside&amp;gt;div&amp;gt;nav&amp;gt;ul&amp;gt;div&amp;gt;div&amp;gt;a&amp;gt;div&amp;gt;div' idx='19' tag='DIV' /&gt;" Guid="e15d2d5a-2648-4446-8a4f-78f5b9a3aa1d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f98c60b16dd455a800c6e4b976993dd2.png" xmlns="">0kHn-ugZnckuFRqO9-eE4CA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

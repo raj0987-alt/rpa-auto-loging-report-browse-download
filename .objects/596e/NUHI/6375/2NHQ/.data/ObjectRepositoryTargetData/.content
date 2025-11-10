@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yi8adxUOYkmt0vH1pqM7eQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228/hourly-production" CVScreenId="e26c1e78-df6f-44ab-bcd1-12714ea5ba6b" CvElementArea="1018, 367, 442, 33" CvType="InputBox" DesignTimeRectangle="1429, 375, 19, 19" ElementType="Icon" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl type='' parentid='root' tag='svg' class='MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-vubbuv' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="79aefb46-77d8-4fb0-9060-e85676435f38" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e26c1e78-df6f-44ab-bcd1-12714ea5ba6b" CvElementArea="1018, 367, 442, 33" CvType="InputBox" DesignTimeRectangle="1020, 372, 389, 25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id=':r6:' tag='INPUT' /&gt;" Guid="e6e1fe2d-4c5f-4818-8c46-11b864f12f73" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="5" Y="5" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="074aeb1d1c2da6eee53588a90322d8bb.png" xmlns="">0JRgrQRAYQk6SRrGhvXf2NQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

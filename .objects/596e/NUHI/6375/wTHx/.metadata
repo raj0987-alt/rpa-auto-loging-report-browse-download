@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Hourly Production Report",
+  "Type": "Element",
+  "Id": "wTHxIzJlZk-7rHJoPO9QIw",
+  "Reference": "40XOwWObhESxES46swmxgA/wTHxIzJlZk-7rHJoPO9QIw",
+  "ParentRef": "40XOwWObhESxES46swmxgA/63752NI9VEmvBZ-DnFXbTQ",
+  "Created": "2025-11-08T07:06:32.004666Z",
+  "Updated": "2025-11-08T07:06:32.004666Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

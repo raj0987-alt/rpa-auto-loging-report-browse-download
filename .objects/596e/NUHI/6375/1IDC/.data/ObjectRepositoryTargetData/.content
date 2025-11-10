@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XGyYbjtFuUKY-ERfsDEEdw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228/hourly-production" CVScreenId="8b0729be-78f4-441e-bc19-e89a3f8d29f0" CvElementArea="1579, 287, 25, 26" CvType="Icon" DesignTimeRectangle="1577, 285, 29, 30" ElementType="Icon" ElementVisibilityArgument="Interactive" Guid="953ec1df-466d-4613-b162-ae2933ad803a" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB0AAAAeCAYAAADQBxWhAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAC+SURBVEhL7dTRCQMhEEXRLcyG7MBK7MQO7MACrMEKDE8wyEviOAvuT/y4RJTxLEuSyxhTn+7ijSc66NYOKmatfcdnUrdR730tpbRPPpM6qNhBV1KhIYTqnGtrRrGPc5751jKKS4EgrEeUz3iWW0bRePmIakCkQtEIj62CSI0ihjUguoWiDmtBJKIxxhbvo1/gbAaJaH+FvD8L4GxGRFNK7YL+9Kthju9aRvGTyDl/fFtnAZz9U4nojg66tf9BX3HTZAONzGUQAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset Y="-2" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="90080f96d7835095fe5ba9a17d48caef.png" xmlns="">01ITO4bh9YkSPgjvjsiLuHA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

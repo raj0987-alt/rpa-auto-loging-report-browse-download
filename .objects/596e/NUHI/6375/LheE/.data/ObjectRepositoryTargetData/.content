@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-vCFL_PrXkaX-AqFoFxFVw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228/login" CVScreenId="c4283b93-07e8-4ec0-b64b-0127649ee0af" CvElementArea="844, 592, 262, 42" CvType="InputBox" DesignTimeRectangle="867, 592, 195, 40" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id=':r1:' tag='INPUT' /&gt;" Guid="26142274-abf4-4da3-9a4a-5836c07a2a4d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c525372202bcab02ee60fea7732609f6.png" xmlns="">0LgKaK_JCVEyZZCg6GAdLRw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-ov7sMwPP0SAFlyGXDwGpQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228/hourly-production" CVScreenId="8a30f192-7a43-4f44-8dc8-cdca27941484" CvElementArea="1778, 361, 130, 41" CvTextArea="1817, 374, 50, 17" CvTextArgument="Report" CvType="Button" DesignTimeRectangle="1781, 364, 125, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id=':r5:' tag='BUTTON' /&gt;" Guid="2739b981-f86f-451b-b587-df90a055a283" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7da805adbc92feb262121717175e54a7.png" xmlns="">0ObGQPEZcVkiICFMKVudiTQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

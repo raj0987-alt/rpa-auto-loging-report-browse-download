@@ -1,0 +1,13 @@
+﻿{
+  "Name": "MerchandisingOMSMerchan…",
+  "Type": "Element",
+  "Id": "E5EWeHKjE0maQBrdvtkyNQ",
+  "Reference": "40XOwWObhESxES46swmxgA/E5EWeHKjE0maQBrdvtkyNQ",
+  "ParentRef": "40XOwWObhESxES46swmxgA/63752NI9VEmvBZ-DnFXbTQ",
+  "Created": "2025-11-06T05:57:32.7968651Z",
+  "Updated": "2025-11-06T05:57:32.7968651Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

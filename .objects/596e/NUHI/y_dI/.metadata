@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ERP",
+  "Type": "Screen",
+  "Id": "y_dIlYQ6U06auPtAJY6S5g",
+  "Reference": "40XOwWObhESxES46swmxgA/y_dIlYQ6U06auPtAJY6S5g",
+  "ParentRef": "40XOwWObhESxES46swmxgA/NUHI-gAPF0aEqG0JOmPyAw",
+  "Created": "2025-11-05T10:41:36.2719969Z",
+  "Updated": "2025-11-05T10:41:36.2719969Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Learn UiPath from Scratch",
+  "Type": "App",
+  "Id": "28eHpEhPZUOi7cdjucnSqg",
+  "Reference": "40XOwWObhESxES46swmxgA/28eHpEhPZUOi7cdjucnSqg",
+  "Created": "2025-11-05T10:35:10.8961502Z",
+  "Updated": "2025-11-05T10:35:10.8961502Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

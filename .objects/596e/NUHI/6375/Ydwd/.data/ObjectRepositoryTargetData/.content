@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lm2vTdr0aUOYKzOMSNISrw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228/hourly-production" CVScreenId="3564d20a-ffcd-4974-8736-320ce3fda717" CvTextArea="286, 32, 40, 18" CvTextArgument="Keep" CvType="Text" DesignTimeRectangle="265, 26, 81, 31" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Recent download history' role='dialog' /&gt;&lt;ctrl name='Keep baae4011-5769-4f88-a809-f0d917261531.pdf' role='push button' /&gt;" Guid="cee2ebb1-29e2-46f5-8b8c-e5f1185dc6c3" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Recent download history' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e31f3cd32fc6342bb65f4d133f774589.png" xmlns="">0h1OvOmJqQ02ZfFLW5Ai80A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT r2l",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "Krtt4_9L1UCv7RsPBdHdQQ",
+  "Reference": "40XOwWObhESxES46swmxgA/Krtt4_9L1UCv7RsPBdHdQQ",
+  "ParentRef": "40XOwWObhESxES46swmxgA/63752NI9VEmvBZ-DnFXbTQ",
+  "Created": "2025-11-06T10:47:08.1886213Z",
+  "Updated": "2025-11-06T10:47:08.1886213Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

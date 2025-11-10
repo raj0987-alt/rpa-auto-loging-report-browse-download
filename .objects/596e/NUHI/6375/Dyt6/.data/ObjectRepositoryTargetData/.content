@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kLmqGBXwZU27DB3uUsYE4w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="203.202.240.228/login" CVScreenId="1e96382d-930e-4279-b7b4-1f8a584bc81b" CvElementArea="828, 639, 279, 39" CvTextArea="959, 651, 41, 16" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="832, 641, 273, 35" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='_custom_btn_dzdx9_87 _btn_dzdx9_125' aaname='Login' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Login' /&gt;" Guid="29482e82-5070-419c-a03c-ef5fe17b5525" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ERP' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1e96382d-930e-4279-b7b4-1f8a584bc81b" CvElementArea="828, 639, 279, 39" CvTextArea="959, 651, 41, 16" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="961, 648, 39, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Login' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Login' /&gt;" Guid="0461ddc7-7bbe-42aa-b260-85729befb014" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7252c7dfee229a96f6516de9f2f0cd4a.png" xmlns="">05D4dPBruaEydmm2rOnJ_bA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
